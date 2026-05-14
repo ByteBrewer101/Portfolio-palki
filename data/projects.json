@@ -1,0 +1,109 @@
+{
+  "developer": {
+    "name": "Palak Singh",
+    "title": "Software Engineer",
+    "tagline": "Architecting scalable systems and building dynamic user interfaces.",
+    "bio": "Associate Software Engineer at Mphasis and former Freelance Backend Engineer. I specialize in the MERN stack, Node.js, React, and creating scalable, high-performance applications.",
+    "location": "India",
+    "email": "palaksingh2802@gmail.com",
+    "github": "https://github.com/palaksingh2802",
+    "linkedin": "https://linkedin.com/in/palaksingh2802",
+    "twitter": "https://twitter.com/",
+    "availableForWork": true,
+    "skills": [
+      "JavaScript", "TypeScript", "Java", "SQL",
+      "React.js", "Next.js", "Node.js", "Express.js",
+      "MongoDB", "PostgreSQL", "Docker", "Git"
+    ]
+  },
+  "projects": [
+    {
+      "id": "gryffincode",
+      "title": "Gryffincode",
+      "shortDesc": "Interactive Harry Potter-themed coding platform.",
+      "longDesc": "Developed a Harry Potter-themed coding platform to increase beginner engagement and gamify learning. Engineered robust backend with RESTful APIs ensuring 99.9% uptime, secure content access, and scalable user management. Project recognized with a Scopus-indexed research publication.",
+      "tags": ["React", "Tailwind", "Express", "MongoDB"],
+      "category": "EdTech / Web App",
+      "year": "2024",
+      "status": "Live",
+      "liveUrl": "#",
+      "githubUrl": "https://github.com/palaksingh2802/gryffincode",
+      "thumbnail": "/projects/gryffincode.png",
+      "featured": true,
+      "highlights": [
+        "Gamified learning experience",
+        "99.9% API uptime",
+        "Scopus-indexed research publication"
+      ],
+      "metrics": {
+        "retention": "+40%",
+        "uptime": "99.9%"
+      }
+    },
+    {
+      "id": "chatterbox",
+      "title": "Chatterbox",
+      "shortDesc": "Real-Time WebSocket App for ultra-low-latency communication.",
+      "longDesc": "Engineered a fullstack real-time chat platform using TypeScript and WebSockets. Crafted a mobile-first, fully responsive UI with React and Tailwind CSS for seamless user experience. Modular backend and frontend repositories.",
+      "tags": ["React", "Tailwind", "TypeScript", "WebSockets"],
+      "category": "Communication / Web App",
+      "year": "2024",
+      "status": "Live",
+      "liveUrl": "#",
+      "githubUrl": "https://github.com/palaksingh2802/chatterbox",
+      "thumbnail": "/projects/chatterbox.png",
+      "featured": true,
+      "highlights": [
+        "Ultra-low-latency communication",
+        "Mobile-first responsive UI",
+        "Modular architecture"
+      ],
+      "metrics": {
+        "latency": "<50ms"
+      }
+    },
+    {
+      "id": "ai-webbuilder",
+      "title": "AI WebBuilder",
+      "shortDesc": "GPT-4o Powered Site Generator.",
+      "longDesc": "Built an AI-driven MERN application to dynamically generate production-ready websites from natural language prompts, reducing dev effort by 70%. Integrated Clerk for secure authentication and utilized Monaco Editor and WebContainers for real-time code editing.",
+      "tags": ["React", "GPT-4o", "Monaco", "Clerk", "Azure", "MongoDB"],
+      "category": "AI / Developer Tool",
+      "year": "2024",
+      "status": "Live",
+      "liveUrl": "#",
+      "githubUrl": "https://github.com/palaksingh2802/ai-webbuilder",
+      "thumbnail": "/projects/ai-webbuilder.png",
+      "featured": true,
+      "highlights": [
+        "Dynamic site generation via LLMs",
+        "Real-time code preview via WebContainers",
+        "OAuth integration with Clerk"
+      ],
+      "metrics": {
+        "devEffort": "-70%",
+        "authReliability": "+60%"
+      }
+    },
+    {
+      "id": "lan-file-share",
+      "title": "LAN File Sharing App",
+      "shortDesc": "Cross-platform peer-to-peer LAN file transfer app.",
+      "longDesc": "Developed a cross-platform, peer-to-peer LAN file transfer app with intuitive GUI (Tkinter) and QR code device pairing. Implemented socket-based architecture to ensure secure, fast, and reliable transfers across networks.",
+      "tags": ["Python", "Sockets", "Tkinter", "PyQRCode"],
+      "category": "Networking / Desktop App",
+      "year": "2023",
+      "status": "Completed",
+      "liveUrl": "#",
+      "githubUrl": "https://github.com/palaksingh2802/lan-file-share",
+      "thumbnail": "/projects/lan-file.png",
+      "featured": false,
+      "highlights": [
+        "QR code device pairing",
+        "Socket-based P2P transfer",
+        "Cross-platform GUI"
+      ],
+      "metrics": {}
+    }
+  ]
+}
