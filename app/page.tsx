@@ -264,8 +264,8 @@ export default function HomePage() {
         <div style={{ display: "flex", flexDirection: "column", gap: "64px" }}>
           <FadeIn delay={0.1}>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "16px" }}>
-              <StatCard value="4+" label="YRS EXP." delay={0} />
-              <StatCard value="12" label="PROJ. SHIP" delay={0.1} />
+              <StatCard value="1+" label="YRS EXP." delay={0} />
+              <StatCard value="6" label="PROJ. SHIP" delay={0.1} />
               <StatCard value="5" label="OSS REPOS" delay={0.2} />
             </div>
           </FadeIn>
