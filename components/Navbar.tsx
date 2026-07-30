@@ -98,7 +98,7 @@ export default function Navbar() {
                 letterSpacing: "0.2em",
                 textTransform: "uppercase"
               }}>
-                [ Palki.S ]
+                [ Palak Singh ]
               </span>
             </motion.div>
           </Link>
@@ -165,7 +165,7 @@ export default function Navbar() {
             </motion.button>
 
             {/* CTA */}
-            <Link href="mailto:palki@example.com" style={{ textDecoration: "none", marginLeft: "8px" }}>
+            <Link href="mailto:palaksingh2802@gmail.com" style={{ textDecoration: "none", marginLeft: "8px" }}>
               <motion.div
                 whileHover={{ y: -2, transition: { type: "spring", stiffness: 400, damping: 10 } }}
                 whileTap={{ scale: 0.95 }}
@@ -266,7 +266,7 @@ export default function Navbar() {
                 </Link>
               </motion.div>
             ))}
-            <Link href="mailto:palki@example.com" style={{ textDecoration: "none" }}>
+            <Link href="mailto:palaksingh2802@gmail.com" style={{ textDecoration: "none" }}>
               <div style={{
                 padding: "16px",
                 fontSize: "12px",

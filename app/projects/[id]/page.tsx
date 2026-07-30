@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: Props) {
   const project = data.projects.find((p) => p.id === id);
   if (!project) return {};
   return {
-    title: `${project.title} — Palki Sharma`,
+    title: `${project.title} — Palak Singh`,
     description: project.shortDesc,
   };
 }

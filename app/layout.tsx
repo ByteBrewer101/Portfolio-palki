@@ -11,8 +11,8 @@ const jbMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Palki Sharma — Structural / Fullstack",
-  description: "Architectural blueprint portfolio of Palki Sharma.",
+  title: "Palak Singh — Structural / Fullstack",
+  description: "Architectural blueprint portfolio of Palak Singh.",
 };
 
 export default function RootLayout({
