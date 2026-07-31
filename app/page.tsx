@@ -3,7 +3,7 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import Link from "next/link";
-import { ArrowRight, Mail } from "lucide-react";
+import { ArrowRight, Download, Mail } from "lucide-react";
 import data from "@/data/projects.json";
 import SkillBadge from "@/components/SkillBadge";
 import ProjectCard from "@/components/ProjectCard";
@@ -101,6 +101,30 @@ export default function HomePage() {
                 }}>
                   {developer.tagline}
                 </p>
+
+                <a href={developer.cvUrl} download style={{ textDecoration: "none", display: "inline-block", marginTop: "32px" }}>
+                  <motion.div
+                    whileHover={{ scale: 1.05, transition: { type: "spring", stiffness: 400, damping: 20 } }}
+                    whileTap={{ scale: 0.95 }}
+                    style={{
+                      padding: "12px 24px",
+                      border: "1px solid var(--color-border)",
+                      background: "var(--color-text-primary)",
+                      color: "var(--color-bg)",
+                      fontSize: "11px",
+                      fontWeight: 600,
+                      cursor: "crosshair",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: "12px",
+                      textTransform: "uppercase",
+                      letterSpacing: "0.1em",
+                    }}
+                  >
+                    <Download size={14} />
+                    Download CV
+                  </motion.div>
+                </a>
 
                 {/* Location as metadata */}
                 <div style={{ marginTop: "32px", fontSize: "10px", letterSpacing: "0.15em", textTransform: "uppercase", display: "flex", gap: "24px" }}>
